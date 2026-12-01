@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "AI Briefing — 1 December 2026",
+    "description": "Deep dives: Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’ · Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments · Accurate scientific data curation and citation verification with Google Antigravity · Anthropic delays AI model training to address safety, \"self improvement\" concerns. Plus 7 quick hits and the research corner.",
+    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-12-01/2026-12-01.mp3",
+    "bytes": 11376162,
+    "seconds": 1409
+  },
+  {
     "date": "2026-11-30",
     "title": "AI Briefing — 30 November 2026",
     "description": "Deep dives: Anthropic has made a major breakthrough in theoretical cryptanalysis · Self-hosted software development factory · Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison · Jensen Huang scheduled to testify before Congress this week. Plus 7 quick hits and the research corner.",
@@ -470,13 +478,5 @@
     "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-04/2026-09-04.mp3",
     "bytes": 11479294,
     "seconds": 1421
-  },
-  {
-    "date": "2026-09-03",
-    "title": "AI Briefing — 3 September 2026",
-    "description": "Deep dives: Palo Alto Networks paid $500M for Thrive-backed Console, sources say · OpenAI’s new reasoning technique alarms AI safety experts · HiddenLayer nabs $100M as enterprises rush to secure their AI deployments · Wonderful more than doubles its valuation to $5B in under 6 months. Plus 7 quick hits and the research corner.",
-    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-03/2026-09-03.mp3",
-    "bytes": 11599159,
-    "seconds": 1436
   }
 ]

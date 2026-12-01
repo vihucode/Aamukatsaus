@@ -6,12 +6,22 @@
     <atom:link href="https://vihucode.github.io/Aamukatsaus/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, auto-generated 25-minute morning briefing on AI and tech: deep dives, quick hits and a research corner. Fresh every day before 06:00 Helsinki.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:40:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:25:57 +0000</lastBuildDate>
     <itunes:author>Aamukatsaus</itunes:author>
     <itunes:image href="https://vihucode.github.io/Aamukatsaus/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>AI Briefing — 1 December 2026</title>
+      <description>Deep dives: Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’ · Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments · Accurate scientific data curation and citation verification with Google Antigravity · Anthropic delays AI model training to address safety, "self improvement" concerns. Plus 7 quick hits and the research corner.</description>
+      <link>https://vihucode.github.io/Aamukatsaus/shownotes/2026-12-01.md</link>
+      <guid isPermaLink="false">2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 03:30:00 +0000</pubDate>
+      <enclosure url="https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-12-01/2026-12-01.mp3" length="11376162" type="audio/mpeg"/>
+      <itunes:duration>0:23:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AI Briefing — 30 November 2026</title>
       <description>Deep dives: Anthropic has made a major breakthrough in theoretical cryptanalysis · Self-hosted software development factory · Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison · Jensen Huang scheduled to testify before Congress this week. Plus 7 quick hits and the research corner.</description>
@@ -600,16 +610,6 @@
       <pubDate>Fri, 04 Sep 2026 03:30:00 +0000</pubDate>
       <enclosure url="https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-04/2026-09-04.mp3" length="11479294" type="audio/mpeg"/>
       <itunes:duration>0:23:41</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>AI Briefing — 3 September 2026</title>
-      <description>Deep dives: Palo Alto Networks paid $500M for Thrive-backed Console, sources say · OpenAI’s new reasoning technique alarms AI safety experts · HiddenLayer nabs $100M as enterprises rush to secure their AI deployments · Wonderful more than doubles its valuation to $5B in under 6 months. Plus 7 quick hits and the research corner.</description>
-      <link>https://vihucode.github.io/Aamukatsaus/shownotes/2026-09-03.md</link>
-      <guid isPermaLink="false">2026-09-03</guid>
-      <pubDate>Thu, 03 Sep 2026 03:30:00 +0000</pubDate>
-      <enclosure url="https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-03/2026-09-03.mp3" length="11599159" type="audio/mpeg"/>
-      <itunes:duration>0:23:56</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
