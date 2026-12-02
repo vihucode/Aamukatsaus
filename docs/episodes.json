@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "AI Briefing — 3 December 2026",
+    "description": "Deep dives: Perplexity caught an autonomous AI hacker trying to steal tokens · Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning · AWS is making Anthropic Claude available on-premises for the first time · What to Make of the NSA Advisory. Plus 7 quick hits and the research corner.",
+    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-12-03/2026-12-03.mp3",
+    "bytes": 11615473,
+    "seconds": 1438
+  },
+  {
     "date": "2026-12-01",
     "title": "AI Briefing — 1 December 2026",
     "description": "Deep dives: Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’ · Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments · Accurate scientific data curation and citation verification with Google Antigravity · Anthropic delays AI model training to address safety, \"self improvement\" concerns. Plus 7 quick hits and the research corner.",
@@ -469,14 +477,6 @@
     "description": "Deep dives: Research acceleration: The view inside OpenAI · OpenAI’s rogue agents keep escaping, with no formal process to investigate them · An Alien Mind · Show HN: Engrim – A universal, local-first SQLite memory engine for AI CLIs. Plus 7 quick hits and the research corner.",
     "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-07/2026-09-07.mp3",
     "bytes": 11475110,
-    "seconds": 1421
-  },
-  {
-    "date": "2026-09-04",
-    "title": "AI Briefing — 4 September 2026",
-    "description": "Deep dives: GPT-6 Astra · Nvidia buys Hugging Face, the GitHub of AI, for $13 billion · Grep beats LSP? Why coding agents ignore your fancier tools · Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out. Plus 7 quick hits and the research corner.",
-    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-04/2026-09-04.mp3",
-    "bytes": 11479294,
     "seconds": 1421
   }
 ]
