@@ -1,17 +1,17 @@
 {
   "topics": {
-    "AI agents & orchestration": 1.449,
-    "LLM releases & evals": 1.099,
+    "AI agents & orchestration": 1.446,
+    "LLM releases & evals": 1.096,
     "Microsoft & Copilot ecosystem": 1.0,
-    "dev tooling & developer experience": 1.099,
+    "dev tooling & developer experience": 1.096,
     "ML research": 1.0,
-    "open-source AI": 1.049,
-    "chips/GPU & AI infrastructure": 1.149,
+    "open-source AI": 1.046,
+    "chips/GPU & AI infrastructure": 1.146,
     "AI policy & regulation": 1.0,
-    "security": 1.299,
+    "security": 1.296,
     "big tech business": 1.0,
-    "consumer gadgets": 0.901,
-    "crypto": 0.601,
+    "consumer gadgets": 0.904,
+    "crypto": 0.604,
     "AI labor impact": 1.0
   },
   "boosted_entities": [

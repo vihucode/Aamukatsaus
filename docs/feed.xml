@@ -6,7 +6,7 @@
     <atom:link href="https://vihucode.github.io/Aamukatsaus/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Private, auto-generated 25-minute morning briefing on AI and tech: deep dives, quick hits and a research corner. Fresh every day before 06:00 Helsinki.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 23:36:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:56:00 +0000</lastBuildDate>
     <itunes:author>Aamukatsaus</itunes:author>
     <itunes:image href="https://vihucode.github.io/Aamukatsaus/cover.png"/>
     <itunes:category text="Technology"/>
@@ -14,12 +14,12 @@
     <itunes:block>Yes</itunes:block>
     <item>
       <title>AI Briefing — 3 December 2026</title>
-      <description>Deep dives: Perplexity caught an autonomous AI hacker trying to steal tokens · Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning · AWS is making Anthropic Claude available on-premises for the first time · What to Make of the NSA Advisory. Plus 7 quick hits and the research corner.</description>
+      <description>Deep dives: What to Make of the NSA Advisory · Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning · AWS is making Anthropic Claude available on-premises for the first time · The end of freelance web development. Plus 7 quick hits and the research corner.</description>
       <link>https://vihucode.github.io/Aamukatsaus/shownotes/2026-12-03.md</link>
       <guid isPermaLink="false">2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 03:30:00 +0000</pubDate>
-      <enclosure url="https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-12-03/2026-12-03.mp3" length="11615473" type="audio/mpeg"/>
-      <itunes:duration>0:23:58</itunes:duration>
+      <enclosure url="https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-12-03/2026-12-03.mp3" length="12029667" type="audio/mpeg"/>
+      <itunes:duration>0:24:50</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
