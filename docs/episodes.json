@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "AI Briefing — 4 December 2026",
+    "description": "Deep dives: Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate · Rumors of the encryption AI apocalypse keep coming · Welcome Qwen 4: Cutting-edge intelligence on-device · MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model. Plus 7 quick hits and the research corner.",
+    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-12-04/2026-12-04.mp3",
+    "bytes": 12438212,
+    "seconds": 1541
+  },
+  {
     "date": "2026-12-03",
     "title": "AI Briefing — 3 December 2026",
     "description": "Deep dives: What to Make of the NSA Advisory · Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning · AWS is making Anthropic Claude available on-premises for the first time · The end of freelance web development. Plus 7 quick hits and the research corner.",
@@ -470,13 +478,5 @@
     "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-08/2026-09-08.mp3",
     "bytes": 12514568,
     "seconds": 1551
-  },
-  {
-    "date": "2026-09-07",
-    "title": "AI Briefing — 7 September 2026",
-    "description": "Deep dives: Research acceleration: The view inside OpenAI · OpenAI’s rogue agents keep escaping, with no formal process to investigate them · An Alien Mind · Show HN: Engrim – A universal, local-first SQLite memory engine for AI CLIs. Plus 7 quick hits and the research corner.",
-    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-07/2026-09-07.mp3",
-    "bytes": 11475110,
-    "seconds": 1421
   }
 ]
