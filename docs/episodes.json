@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "AI Briefing — 7 December 2026",
+    "description": "Deep dives: Sovereign Agents: The Pathway to Irreversible Loss of Control · Joint statement from OpenAI and Anthropic on recent advances in cryptography · Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI · The bitter lesson for agent memory. Plus 7 quick hits and the research corner.",
+    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-12-07/2026-12-07.mp3",
+    "bytes": 11322609,
+    "seconds": 1402
+  },
+  {
     "date": "2026-12-04",
     "title": "AI Briefing — 4 December 2026",
     "description": "Deep dives: Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate · Rumors of the encryption AI apocalypse keep coming · Welcome Qwen 4: Cutting-edge intelligence on-device · MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model. Plus 7 quick hits and the research corner.",
@@ -470,13 +478,5 @@
     "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-09/2026-09-09.mp3",
     "bytes": 11225129,
     "seconds": 1390
-  },
-  {
-    "date": "2026-09-08",
-    "title": "AI Briefing — 8 September 2026",
-    "description": "Deep dives: Mistral raises €3B to make sovereign, open-weight AI the technology frontier · We have a year to fix security everywhere · How well do agents use test/verification techniques? · The VMs Powering Mobile Agents (Instinct, Claude Code). Plus 7 quick hits.",
-    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-08/2026-09-08.mp3",
-    "bytes": 12514568,
-    "seconds": 1551
   }
 ]
