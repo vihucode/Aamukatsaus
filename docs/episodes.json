@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "AI Briefing — 8 December 2026",
+    "description": "Deep dives: Inco AI wants to speed up AI inference using, you guessed it, AI agents · OpenAI’s chief scientist: “We must establish a stopping point” · Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up · Post-quantum SSH on the Hub. Plus 7 quick hits and the research corner.",
+    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-12-08/2026-12-08.mp3",
+    "bytes": 11847882,
+    "seconds": 1467
+  },
+  {
     "date": "2026-12-07",
     "title": "AI Briefing — 7 December 2026",
     "description": "Deep dives: Sovereign Agents: The Pathway to Irreversible Loss of Control · Joint statement from OpenAI and Anthropic on recent advances in cryptography · Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI · The bitter lesson for agent memory. Plus 7 quick hits and the research corner.",
@@ -470,13 +478,5 @@
     "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-10/2026-09-10.mp3",
     "bytes": 10795666,
     "seconds": 1336
-  },
-  {
-    "date": "2026-09-09",
-    "title": "AI Briefing — 9 September 2026",
-    "description": "Deep dives: On the Navier–Stokes Millennium Prize Problem · What OpenAI’s latest controversy tells us about the future of math · I resigned from Anthropic today · Hackers are stealing Claude tokens from subscribers. Plus 7 quick hits and the research corner.",
-    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-09/2026-09-09.mp3",
-    "bytes": 11225129,
-    "seconds": 1390
   }
 ]
