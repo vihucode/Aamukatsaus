@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "AI Briefing — 9 December 2026",
+    "description": "Deep dives: Microsoft calls for AI laws, warning that agents are slipping out of human control · Reflection Robotics’ new model aims to one-shot electronics manufacturing · State of AI, 2026 · New York governor says she made ‘over 500’ reforms with the help of AI. Plus 7 quick hits and the research corner.",
+    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-12-09/2026-12-09.mp3",
+    "bytes": 10993556,
+    "seconds": 1361
+  },
+  {
     "date": "2026-12-08",
     "title": "AI Briefing — 8 December 2026",
     "description": "Deep dives: Inco AI wants to speed up AI inference using, you guessed it, AI agents · OpenAI’s chief scientist: “We must establish a stopping point” · Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up · Post-quantum SSH on the Hub. Plus 7 quick hits and the research corner.",
@@ -470,13 +478,5 @@
     "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-11/2026-09-11.mp3",
     "bytes": 11421767,
     "seconds": 1414
-  },
-  {
-    "date": "2026-09-10",
-    "title": "AI Briefing — 10 September 2026",
-    "description": "Deep dives: Quoting Calif Research · OpenAI adds a prominent AI doomer to its board of directors · OpenAI’s sly mathematical breakthrough sends a chill through academia · GPT-6 Astra: The next generation in intelligence for work. Plus 7 quick hits and the research corner.",
-    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-10/2026-09-10.mp3",
-    "bytes": 10795666,
-    "seconds": 1336
   }
 ]
