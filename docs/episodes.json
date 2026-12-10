@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "AI Briefing — 10 December 2026",
+    "description": "Deep dives: Meet the man who designed Anthropic’s wild corporate structure · Nscale’s Anthropic data center on hold as Nvidia’s austerity bites · Palantir alums hit $1.35B valuation betting on what AI coding tools miss · World Mechanics launches with $30 million to peer inside the AI that powers robots. Plus 7 quick hits and the research corner.",
+    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-12-10/2026-12-10.mp3",
+    "bytes": 11559412,
+    "seconds": 1431
+  },
+  {
     "date": "2026-12-09",
     "title": "AI Briefing — 9 December 2026",
     "description": "Deep dives: Microsoft calls for AI laws, warning that agents are slipping out of human control · Reflection Robotics’ new model aims to one-shot electronics manufacturing · State of AI, 2026 · New York governor says she made ‘over 500’ reforms with the help of AI. Plus 7 quick hits and the research corner.",
@@ -470,13 +478,5 @@
     "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-14/2026-09-14.mp3",
     "bytes": 11263203,
     "seconds": 1394
-  },
-  {
-    "date": "2026-09-11",
-    "title": "AI Briefing — 11 September 2026",
-    "description": "Deep dives: OpenAI Agents API · Anthropic details distillation campaigns from Alibaba, Moonshot AI, and DeepSeek · Cognition launches new SWE-2 model, Rivaling Fable 5.1 and GPT-Astra · Google will buy half the electricity from one of Finland's nuclear power plants. Plus 7 quick hits and the research corner.",
-    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-11/2026-09-11.mp3",
-    "bytes": 11421767,
-    "seconds": 1414
   }
 ]
