@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "AI Briefing — 14 December 2026",
+    "description": "Deep dives: DeepSeek-v4.1-Flash-1214 · Introducing GPT‑6.3 Astra · Publishers say Meta planned book-scanning operation to train AI on millions of titles · Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers. Plus 7 quick hits and the research corner.",
+    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-12-14/2026-12-14.mp3",
+    "bytes": 12904285,
+    "seconds": 1599
+  },
+  {
     "date": "2026-12-11",
     "title": "AI Briefing — 11 December 2026",
     "description": "Deep dives: Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws · Sex, drugs, and security clearances: The trouble with nationalizing AI · Easing power grid congestion · Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?. Plus 7 quick hits and the research corner.",
@@ -470,13 +478,5 @@
     "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-16/2026-09-16.mp3",
     "bytes": 10825580,
     "seconds": 1340
-  },
-  {
-    "date": "2026-09-15",
-    "title": "AI Briefing — 15 September 2026",
-    "description": "Deep dives: Is Big Tech’s AI slowdown a safety pact or a cartel? · AI leaders want to hit the brakes after years of reckless speed · Pion, an agent designed to run any company autonomously · Microsoft’s new AI ‘code of conduct’ tells models not to hack systems or trick humans. Plus 7 quick hits and the research corner.",
-    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-15/2026-09-15.mp3",
-    "bytes": 12827515,
-    "seconds": 1590
   }
 ]
