@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "AI Briefing — 15 December 2026",
+    "description": "Deep dives: AI agents are running into a busywork problem · AI is getting smarter — and better at hiding what it’s up to · AI use is accelerating. So is the gap between companies. · Neuralwatt says it can double inference capacity without new power plants — here’s how. Plus 7 quick hits and the research corner.",
+    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-12-15/2026-12-15.mp3",
+    "bytes": 11680950,
+    "seconds": 1447
+  },
+  {
     "date": "2026-12-14",
     "title": "AI Briefing — 14 December 2026",
     "description": "Deep dives: DeepSeek-v4.1-Flash-1214 · Introducing GPT‑6.3 Astra · Publishers say Meta planned book-scanning operation to train AI on millions of titles · Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers. Plus 7 quick hits and the research corner.",
@@ -470,13 +478,5 @@
     "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-17/2026-09-17.mp3",
     "bytes": 10727889,
     "seconds": 1328
-  },
-  {
-    "date": "2026-09-16",
-    "title": "AI Briefing — 16 September 2026",
-    "description": "Deep dives: Gemini 3.8 Live and 3.8 Live Extended Thinking · Introducing System One Models and Jev · We got admin access to Baseten's production GitHub · Microsoft announces Windows and Surface event for October 7th. Plus 7 quick hits and the research corner.",
-    "mp3_url": "https://github.com/vihucode/Aamukatsaus/releases/download/ep-2026-09-16/2026-09-16.mp3",
-    "bytes": 10825580,
-    "seconds": 1340
   }
 ]

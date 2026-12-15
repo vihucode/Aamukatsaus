@@ -1,17 +1,17 @@
 {
   "topics": {
-    "AI agents & orchestration": 1.425,
-    "LLM releases & evals": 1.075,
+    "AI agents & orchestration": 1.422,
+    "LLM releases & evals": 1.072,
     "Microsoft & Copilot ecosystem": 1.0,
-    "dev tooling & developer experience": 1.075,
+    "dev tooling & developer experience": 1.072,
     "ML research": 1.0,
-    "open-source AI": 1.025,
-    "chips/GPU & AI infrastructure": 1.125,
+    "open-source AI": 1.022,
+    "chips/GPU & AI infrastructure": 1.122,
     "AI policy & regulation": 1.0,
-    "security": 1.275,
+    "security": 1.272,
     "big tech business": 1.0,
-    "consumer gadgets": 0.925,
-    "crypto": 0.625,
+    "consumer gadgets": 0.928,
+    "crypto": 0.628,
     "AI labor impact": 1.0
   },
   "boosted_entities": [
@@ -21,5 +21,5 @@
   ],
   "muted_entities": [],
   "style_notes": "Strong appetite for AI agents and infrastructure security. Growing interest in labor/skill impact of AI adoption alongside technical depth.",
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
 }
